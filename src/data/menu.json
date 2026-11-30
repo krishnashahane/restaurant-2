@@ -1,0 +1,1229 @@
+{
+ "info": {
+  "name": "Shelke's Biryani & Tandoor",
+  "tagline": "Biryani · Tandoor · Kebabs — Dehu Road",
+  "cuisines": [
+   "Biryani",
+   "North Indian",
+   "Mughlai",
+   "Kebab",
+   "Chinese",
+   "Seafood"
+  ],
+  "address": "Shruti Pride, Mumbai Bangalore Bypass Highway, Near Sneh Residency Kiwale, Dehu Road, Pune",
+  "phones": [
+   "+919960880400"
+  ],
+  "hours": "11:00 AM – 11:00 PM",
+  "openHour": 11,
+  "closeHour": 23,
+  "lat": 18.669394,
+  "lng": 73.7274052
+ },
+ "categories": [
+  "Biryani",
+  "Veg Soups",
+  "Non-Veg Soups",
+  "Veg Starters",
+  "Non-Veg Starters",
+  "Veg Main Course",
+  "Non-Veg Main Course",
+  "Breads",
+  "Rice",
+  "Fried Rice",
+  "Noodles",
+  "Snacks",
+  "Accompaniments",
+  "Cold Beverages"
+ ],
+ "items": [
+  {
+   "id": "veg-dum-biryani",
+   "category": "Biryani",
+   "name": "Veg Dum Biryani",
+   "price": 110,
+   "description": "",
+   "image": "/menu/veg-dum-biryani.webp",
+   "diet": "veg",
+   "variants": [
+    {
+     "id": "half",
+     "name": "Half",
+     "price": 110
+    },
+    {
+     "id": "full",
+     "name": "Full",
+     "price": 190
+    }
+   ]
+  },
+  {
+   "id": "veg-hyderabadi-biryani",
+   "category": "Biryani",
+   "name": "Veg Hyderabadi Biryani",
+   "price": 210,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "paneer-biryani",
+   "category": "Biryani",
+   "name": "Paneer Biryani",
+   "price": 230,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "paneer-tikka-biryani",
+   "category": "Biryani",
+   "name": "Paneer Tikka Biryani",
+   "price": 270,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "mushroom-biryani",
+   "category": "Biryani",
+   "name": "Mushroom Biryani",
+   "price": 230,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "mushroom-tikka-biryani",
+   "category": "Biryani",
+   "name": "Mushroom Tikka Biryani",
+   "price": 270,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "chicken-biryani",
+   "category": "Biryani",
+   "name": "Chicken Biryani",
+   "price": 240,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-hyderabadi-biryani",
+   "category": "Biryani",
+   "name": "Chicken Hyderabadi Biryani",
+   "price": 260,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-tikka-biryani",
+   "category": "Biryani",
+   "name": "Chicken Tikka Biryani",
+   "price": 290,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-tandoori-biryani",
+   "category": "Biryani",
+   "name": "Chicken Tandoori Biryani",
+   "price": 390,
+   "description": "",
+   "image": "/menu/chicken-tandoori-biryani.webp",
+   "diet": "non-veg"
+  },
+  {
+   "id": "mutton-biryani",
+   "category": "Biryani",
+   "name": "Mutton Biryani",
+   "price": 390,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "mutton-hyderabadi-biryani",
+   "category": "Biryani",
+   "name": "Mutton Hyderabadi Biryani",
+   "price": 410,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "prawns-biryani",
+   "category": "Biryani",
+   "name": "Prawns Biryani",
+   "price": 390,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "veg-manchow-soup",
+   "category": "Veg Soups",
+   "name": "Veg Manchow Soup",
+   "price": 110,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "tomato-soup",
+   "category": "Veg Soups",
+   "name": "Tomato Soup",
+   "price": 120,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "chicken-manchow-soup",
+   "category": "Non-Veg Soups",
+   "name": "Chicken Manchow Soup",
+   "price": 120,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-hot-and-sour-soup",
+   "category": "Non-Veg Soups",
+   "name": "Chicken Hot and Sour Soup",
+   "price": 120,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "paneer-tikka-kebab",
+   "category": "Veg Starters",
+   "name": "Paneer Tikka Kebab",
+   "price": 260,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "paneer-lehsuni-kebab",
+   "category": "Veg Starters",
+   "name": "Paneer Lehsuni Kebab",
+   "price": 270,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "paneer-achari-kebab",
+   "category": "Veg Starters",
+   "name": "Paneer Achari Kebab",
+   "price": 270,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "paneer-malai-kebab",
+   "category": "Veg Starters",
+   "name": "Paneer Malai Kebab",
+   "price": 280,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "veg-seekh-kebab",
+   "category": "Veg Starters",
+   "name": "Veg Seekh Kebab",
+   "price": 190,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "veg-hara-bhara-kebab",
+   "category": "Veg Starters",
+   "name": "Veg Hara Bhara Kebab",
+   "price": 220,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "mushroom-tikka-kebab",
+   "category": "Veg Starters",
+   "name": "Mushroom Tikka Kebab",
+   "price": 270,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "shelkes-special-kebab",
+   "category": "Veg Starters",
+   "name": "Shelkes Special Kebab",
+   "price": 340,
+   "description": "Chefs special.",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "paneer-65",
+   "category": "Veg Starters",
+   "name": "Paneer 65",
+   "price": 230,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "veg-manchurian-dry",
+   "category": "Veg Starters",
+   "name": "Veg Manchurian Dry",
+   "price": 190,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "paneer-chilli-dry",
+   "category": "Veg Starters",
+   "name": "Paneer Chilli Dry",
+   "price": 230,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "paneer-crispy",
+   "category": "Veg Starters",
+   "name": "Paneer Crispy",
+   "price": 260,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "mushroom-chilli",
+   "category": "Veg Starters",
+   "name": "Mushroom Chilli",
+   "price": 220,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "mushroom-crispy",
+   "category": "Veg Starters",
+   "name": "Mushroom Crispy",
+   "price": 240,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "chicken-sukka",
+   "category": "Non-Veg Starters",
+   "name": "Chicken Sukka",
+   "price": 190,
+   "description": "",
+   "image": "/menu/chicken-sukka.webp",
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-tikka-kebab",
+   "category": "Non-Veg Starters",
+   "name": "Chicken Tikka Kebab",
+   "price": 280,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-lehsuni-kebab",
+   "category": "Non-Veg Starters",
+   "name": "Chicken Lehsuni Kebab",
+   "price": 290,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-angara-kebab",
+   "category": "Non-Veg Starters",
+   "name": "Chicken Angara Kebab",
+   "price": 290,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-banjara-kebab",
+   "category": "Non-Veg Starters",
+   "name": "Chicken Banjara Kebab",
+   "price": 290,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-seekh-kebab",
+   "category": "Non-Veg Starters",
+   "name": "Chicken Seekh Kebab",
+   "price": 220,
+   "description": "",
+   "image": "/menu/chicken-seekh-kebab.webp",
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-tangdi-kebab",
+   "category": "Non-Veg Starters",
+   "name": "Chicken Tangdi Kebab",
+   "price": 380,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "shelkes-special-chicken-kebab",
+   "category": "Non-Veg Starters",
+   "name": "Shelkes Special Chicken Kebab",
+   "price": 350,
+   "description": "Chefs special.",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-tandoori-lollipop",
+   "category": "Non-Veg Starters",
+   "name": "Chicken Tandoori Lollipop",
+   "price": 290,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-tandoori",
+   "category": "Non-Veg Starters",
+   "name": "Chicken Tandoori",
+   "price": 270,
+   "description": "",
+   "image": "/menu/chicken-tandoori.webp",
+   "diet": "non-veg",
+   "variants": [
+    {
+     "id": "half",
+     "name": "Half",
+     "price": 270
+    },
+    {
+     "id": "full",
+     "name": "Full",
+     "price": 520
+    }
+   ]
+  },
+  {
+   "id": "mutton-sukka",
+   "category": "Non-Veg Starters",
+   "name": "Mutton Sukka",
+   "price": 350,
+   "description": "",
+   "image": "/menu/mutton-sukka.webp",
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-65",
+   "category": "Non-Veg Starters",
+   "name": "Chicken 65",
+   "price": 270,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-chilli-dry",
+   "category": "Non-Veg Starters",
+   "name": "Chicken Chilli Dry",
+   "price": 240,
+   "description": "",
+   "image": "/menu/chicken-chilli-dry.webp",
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-crispy",
+   "category": "Non-Veg Starters",
+   "name": "Chicken Crispy",
+   "price": 290,
+   "description": "",
+   "image": "/menu/chicken-crispy.webp",
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-lollipop",
+   "category": "Non-Veg Starters",
+   "name": "Chicken Lollipop",
+   "price": 270,
+   "description": "",
+   "image": "/menu/chicken-lollipop.webp",
+   "diet": "non-veg"
+  },
+  {
+   "id": "mix-veg",
+   "category": "Veg Main Course",
+   "name": "Mix Veg",
+   "price": 190,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "veg-kolhapuri",
+   "category": "Veg Main Course",
+   "name": "Veg Kolhapuri",
+   "price": 210,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "veg-hyderabadi",
+   "category": "Veg Main Course",
+   "name": "Veg Hyderabadi",
+   "price": 210,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "veg-jalfrezi",
+   "category": "Veg Main Course",
+   "name": "Veg Jalfrezi",
+   "price": 220,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "veg-maratha",
+   "category": "Veg Main Course",
+   "name": "Veg Maratha",
+   "price": 230,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "green-peas-masala",
+   "category": "Veg Main Course",
+   "name": "Green Peas Masala",
+   "price": 190,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "matar-paneer",
+   "category": "Veg Main Course",
+   "name": "Matar Paneer",
+   "price": 200,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "paneer-masala",
+   "category": "Veg Main Course",
+   "name": "Paneer Masala",
+   "price": 210,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "paneer-tikka-masala",
+   "category": "Veg Main Course",
+   "name": "Paneer Tikka Masala",
+   "price": 240,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "paneer-butter-masala",
+   "category": "Veg Main Course",
+   "name": "Paneer Butter Masala",
+   "price": 240,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "paneer-kaju-masala",
+   "category": "Veg Main Course",
+   "name": "Paneer Kaju Masala",
+   "price": 260,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "kaju-curry",
+   "category": "Veg Main Course",
+   "name": "Kaju Curry",
+   "price": 270,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "kaju-masala",
+   "category": "Veg Main Course",
+   "name": "Kaju Masala",
+   "price": 270,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "paneer-bhurji",
+   "category": "Veg Main Course",
+   "name": "Paneer Bhurji",
+   "price": 220,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "palak-paneer",
+   "category": "Veg Main Course",
+   "name": "Palak Paneer",
+   "price": 220,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "lehsuni-palak",
+   "category": "Veg Main Course",
+   "name": "Lehsuni Palak",
+   "price": 210,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "mushroom-masala",
+   "category": "Veg Main Course",
+   "name": "Mushroom Masala",
+   "price": 210,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "mushroom-tikka-masala",
+   "category": "Veg Main Course",
+   "name": "Mushroom Tikka Masala",
+   "price": 230,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "paneer-mushroom-masala",
+   "category": "Veg Main Course",
+   "name": "Paneer Mushroom Masala",
+   "price": 230,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "dal-fry",
+   "category": "Veg Main Course",
+   "name": "Dal Fry",
+   "price": 120,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "dal-tadka",
+   "category": "Veg Main Course",
+   "name": "Dal Tadka",
+   "price": 150,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "veg-patiala",
+   "category": "Veg Main Course",
+   "name": "Veg Patiala",
+   "price": 270,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "shelkes-chefs-special-veg",
+   "category": "Veg Main Course",
+   "name": "Shelkes Chefs Special Veg",
+   "price": 330,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "egg-bhurji",
+   "category": "Non-Veg Main Course",
+   "name": "Egg Bhurji",
+   "price": 110,
+   "description": "",
+   "image": null,
+   "diet": "egg"
+  },
+  {
+   "id": "chicken-curry",
+   "category": "Non-Veg Main Course",
+   "name": "Chicken Curry",
+   "price": 210,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-masala",
+   "category": "Non-Veg Main Course",
+   "name": "Chicken Masala",
+   "price": 220,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-tikka-masala",
+   "category": "Non-Veg Main Course",
+   "name": "Chicken Tikka Masala",
+   "price": 270,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "butter-chicken",
+   "category": "Non-Veg Main Course",
+   "name": "Butter Chicken",
+   "price": 420,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-kasturi",
+   "category": "Non-Veg Main Course",
+   "name": "Chicken Kasturi",
+   "price": 240,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-keema-masala",
+   "category": "Non-Veg Main Course",
+   "name": "Chicken Keema Masala",
+   "price": 230,
+   "description": "",
+   "image": "/menu/chicken-keema-masala.webp",
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-handi",
+   "category": "Non-Veg Main Course",
+   "name": "Chicken Handi",
+   "price": 310,
+   "description": "",
+   "image": "/menu/chicken-handi.webp",
+   "diet": "non-veg",
+   "variants": [
+    {
+     "id": "half",
+     "name": "Half",
+     "price": 310
+    },
+    {
+     "id": "full",
+     "name": "Full",
+     "price": 540
+    }
+   ]
+  },
+  {
+   "id": "chicken-tikka-handi",
+   "category": "Non-Veg Main Course",
+   "name": "Chicken Tikka Handi",
+   "price": 380,
+   "description": "",
+   "image": null,
+   "diet": "non-veg",
+   "variants": [
+    {
+     "id": "half",
+     "name": "Half",
+     "price": 380
+    },
+    {
+     "id": "full",
+     "name": "Full",
+     "price": 680
+    }
+   ]
+  },
+  {
+   "id": "chicken-malvani-handi",
+   "category": "Non-Veg Main Course",
+   "name": "Chicken Malvani Handi",
+   "price": 350,
+   "description": "",
+   "image": "/menu/chicken-malvani-handi.webp",
+   "diet": "non-veg",
+   "variants": [
+    {
+     "id": "half",
+     "name": "Half",
+     "price": 350
+    },
+    {
+     "id": "full",
+     "name": "Full",
+     "price": 600
+    }
+   ]
+  },
+  {
+   "id": "chicken-tandoori-handi",
+   "category": "Non-Veg Main Course",
+   "name": "Chicken Tandoori Handi",
+   "price": 420,
+   "description": "",
+   "image": null,
+   "diet": "non-veg",
+   "variants": [
+    {
+     "id": "half",
+     "name": "Half",
+     "price": 420
+    },
+    {
+     "id": "full",
+     "name": "Full",
+     "price": 750
+    }
+   ]
+  },
+  {
+   "id": "murgh-musallam",
+   "category": "Non-Veg Main Course",
+   "name": "Murgh Musallam",
+   "price": 460,
+   "description": "",
+   "image": "/menu/murgh-musallam.webp",
+   "diet": "non-veg",
+   "variants": [
+    {
+     "id": "half",
+     "name": "Half",
+     "price": 460
+    },
+    {
+     "id": "full",
+     "name": "Full",
+     "price": 870
+    }
+   ]
+  },
+  {
+   "id": "chicken-patiala",
+   "category": "Non-Veg Main Course",
+   "name": "Chicken Patiala",
+   "price": 330,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "shelkes-chefs-special-chicken",
+   "category": "Non-Veg Main Course",
+   "name": "Shelkes Chefs Special Chicken",
+   "price": 400,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "mutton-masala",
+   "category": "Non-Veg Main Course",
+   "name": "Mutton Masala",
+   "price": 410,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "mutton-malvani-handi",
+   "category": "Non-Veg Main Course",
+   "name": "Mutton Malvani Handi",
+   "price": 590,
+   "description": "",
+   "image": null,
+   "diet": "non-veg",
+   "variants": [
+    {
+     "id": "half",
+     "name": "Half",
+     "price": 590
+    },
+    {
+     "id": "full",
+     "name": "Full",
+     "price": 1080
+    }
+   ]
+  },
+  {
+   "id": "mutton-handi",
+   "category": "Non-Veg Main Course",
+   "name": "Mutton Handi",
+   "price": 540,
+   "description": "",
+   "image": null,
+   "diet": "non-veg",
+   "variants": [
+    {
+     "id": "half",
+     "name": "Half",
+     "price": 540
+    },
+    {
+     "id": "full",
+     "name": "Full",
+     "price": 980
+    }
+   ]
+  },
+  {
+   "id": "roti",
+   "category": "Breads",
+   "name": "Roti",
+   "price": 20,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "butter-roti",
+   "category": "Breads",
+   "name": "Butter Roti",
+   "price": 30,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "wheat-roti",
+   "category": "Breads",
+   "name": "Wheat Roti",
+   "price": 25,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "wheat-butter-roti",
+   "category": "Breads",
+   "name": "Wheat Butter Roti",
+   "price": 35,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "laccha-paratha",
+   "category": "Breads",
+   "name": "Laccha Paratha",
+   "price": 50,
+   "description": "",
+   "image": "/menu/laccha-paratha.webp",
+   "diet": "veg"
+  },
+  {
+   "id": "aloo-paratha",
+   "category": "Breads",
+   "name": "Aloo Paratha",
+   "price": 90,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "paneer-paratha",
+   "category": "Breads",
+   "name": "Paneer Paratha",
+   "price": 120,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "cheese-butter-garlic-naan",
+   "category": "Breads",
+   "name": "Cheese Butter Garlic Naan",
+   "price": 95,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "butter-kulcha",
+   "category": "Breads",
+   "name": "Butter Kulcha",
+   "price": 60,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "mix-veg-paratha",
+   "category": "Breads",
+   "name": "Mix Veg Paratha",
+   "price": 100,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "steamed-rice",
+   "category": "Rice",
+   "name": "Steamed Rice",
+   "price": 110,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "jeera-rice",
+   "category": "Rice",
+   "name": "Jeera Rice",
+   "price": 120,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "dal-khichdi",
+   "category": "Rice",
+   "name": "Dal Khichdi",
+   "price": 160,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "dal-khichdi-with-tadka",
+   "category": "Rice",
+   "name": "Dal Khichdi with Tadka",
+   "price": 180,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "veg-pulao",
+   "category": "Rice",
+   "name": "Veg Pulao",
+   "price": 170,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "masala-rice",
+   "category": "Rice",
+   "name": "Masala Rice",
+   "price": 150,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "curd-rice",
+   "category": "Rice",
+   "name": "Curd Rice",
+   "price": 170,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "palak-khichdi",
+   "category": "Rice",
+   "name": "Palak Khichdi",
+   "price": 170,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "veg-fried-rice",
+   "category": "Fried Rice",
+   "name": "Veg Fried Rice",
+   "price": 180,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "veg-schezwan-fried-rice",
+   "category": "Fried Rice",
+   "name": "Veg Schezwan Fried Rice",
+   "price": 190,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "veg-triple-fried-rice",
+   "category": "Fried Rice",
+   "name": "Veg Triple Fried Rice",
+   "price": 240,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "egg-fried-rice",
+   "category": "Fried Rice",
+   "name": "Egg Fried Rice",
+   "price": 190,
+   "description": "",
+   "image": null,
+   "diet": "egg"
+  },
+  {
+   "id": "chicken-fried-rice",
+   "category": "Fried Rice",
+   "name": "Chicken Fried Rice",
+   "price": 210,
+   "description": "",
+   "image": "/menu/chicken-fried-rice.webp",
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-schezwan-fried-rice",
+   "category": "Fried Rice",
+   "name": "Chicken Schezwan Fried Rice",
+   "price": 220,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "chicken-triple-fried-rice",
+   "category": "Fried Rice",
+   "name": "Chicken Triple Fried Rice",
+   "price": 280,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "veg-hakka-noodles",
+   "category": "Noodles",
+   "name": "Veg Hakka Noodles",
+   "price": 180,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "veg-schezwan-noodles",
+   "category": "Noodles",
+   "name": "Veg Schezwan Noodles",
+   "price": 190,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "chicken-hakka-noodles",
+   "category": "Noodles",
+   "name": "Chicken Hakka Noodles",
+   "price": 210,
+   "description": "",
+   "image": null,
+   "diet": "non-veg"
+  },
+  {
+   "id": "finger-chips",
+   "category": "Snacks",
+   "name": "Finger Chips",
+   "price": 110,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "egg-omelette",
+   "category": "Snacks",
+   "name": "Egg Omelette",
+   "price": 80,
+   "description": "",
+   "image": null,
+   "diet": "egg"
+  },
+  {
+   "id": "roasted-papad",
+   "category": "Accompaniments",
+   "name": "Roasted Papad",
+   "price": 30,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "fried-papad",
+   "category": "Accompaniments",
+   "name": "Fried Papad",
+   "price": 40,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "masala-papad",
+   "category": "Accompaniments",
+   "name": "Masala Papad",
+   "price": 60,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  },
+  {
+   "id": "buttermilk",
+   "category": "Cold Beverages",
+   "name": "Buttermilk",
+   "price": 50,
+   "description": "",
+   "image": null,
+   "diet": "veg"
+  }
+ ]
+}
